@@ -1,1 +1,1 @@
-![Grafana example](https://photos.google.com/share/AF1QipMOXHZhZRsxyW2csQ6iOzpZPR9nTq6g9QCSQkSysdlkCs3CyHUOL7plGbwxgHs9Fg/photo/AF1QipObHBrF59Un5tPmbDV6r6LIB_C-_rpyoCNAJxLE?key=a21yRk5weC1JV195ZnpDMkduSjhKeUJYSGw1SVNR)
+![](https://photos.google.com/share/AF1QipMOXHZhZRsxyW2csQ6iOzpZPR9nTq6g9QCSQkSysdlkCs3CyHUOL7plGbwxgHs9Fg/photo/AF1QipObHBrF59Un5tPmbDV6r6LIB_C-_rpyoCNAJxLE?key=a21yRk5weC1JV195ZnpDMkduSjhKeUJYSGw1SVNR)
